@@ -1,0 +1,371 @@
+
+/* =================================
+   REMBO EMBROIDERY
+   Main Website Styling
+================================= */
+
+
+/* 1. GENERAL STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #F5F2EC;
+    color: #292929;
+    line-height: 1.6;
+}
+
+
+/* 2. NAVIGATION BAR */
+
+header {
+    background-color: #253D55;
+    padding: 15px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo h1 {
+    color: white;
+    font-size: 28px;
+    letter-spacing: 3px;
+}
+
+.logo span {
+    color: #D6B88A;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 15px;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #D6B88A;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    min-height: 520px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(37, 61, 85, 0.537),
+            rgba(37, 61, 85, 0.379)
+        ),
+        url("assets/images/hero.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: #B58B62;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.eyebrow) {
+    font-size: 17px;
+    margin-bottom: 30px;
+    color: #E4E7EA;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #B58B62;
+    color: white;
+    padding: 13px 25px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #96704B;
+}
+
+
+/* 4. SERVICES SECTION */
+
+.services {
+    padding: 80px 8%;
+    background-color: white;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.section-heading h2 {
+    font-size: 35px;
+    color: #253D55;
+    margin-bottom: 12px;
+}
+
+.section-heading > p:last-child {
+    color: #666;
+}
+
+.service-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    background-color: #F5F2EC;
+    padding: 35px 25px;
+    border-radius: 6px;
+    border-bottom: 3px solid #B58B62;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3 {
+    color: #253D55;
+    font-size: 20px;
+    margin-bottom: 12px;
+}
+
+.service-card p {
+    color: #666;
+    font-size: 14px;
+}
+
+
+/* 5. CONTACT SECTION */
+
+.contact {
+    padding: 80px 8%;
+    background-color: #F5F2EC;
+}
+
+#enquiry-form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 35px;
+    border-radius: 8px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+#enquiry-form input,
+#enquiry-form select,
+#enquiry-form textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #D5D5D5;
+    border-radius: 4px;
+    font-size: 14px;
+    font-family: Arial, sans-serif;
+}
+
+#enquiry-form input:focus,
+#enquiry-form select:focus,
+#enquiry-form textarea:focus {
+    outline: none;
+    border-color: #253D55;
+}
+
+#enquiry-form textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+#enquiry-form button {
+    background-color: #253D55;
+    color: white;
+    padding: 15px;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#enquiry-form button:hover {
+    background-color: #B58B62;
+}
+
+#form-message {
+    text-align: center;
+    font-size: 14px;
+}
+
+/* ACCESSIBLE FORM LABELS */
+
+#enquiry-form label {
+    font-size: 14px;
+    font-weight: bold;
+    color: #253D55;
+    margin-bottom: -12px;
+}
+
+#enquiry-form input:focus,
+#enquiry-form select:focus,
+#enquiry-form textarea:focus {
+    outline: 2px solid #B58B62;
+    outline-offset: 2px;
+}
+
+/* KEYBOARD FOCUS */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #B58B62;
+    outline-offset: 4px;
+}
+
+
+/* 6. FOOTER */
+
+footer {
+    background-color: #253D55;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    letter-spacing: 3px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 13px;
+    margin: 5px 0;
+    color: #D9DEE4;
+}
+
+
+/* 7. RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+
+    header {
+        padding: 15px 5%;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        gap: 20px;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 60px 7%;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .service-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .services,
+    .contact {
+        padding: 60px 5%;
+    }
+
+}
+
+
+@media screen and (max-width: 480px) {
+
+    .nav-links {
+        gap: 14px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h2 {
+        font-size: 34px;
+    }
+
+    .hero-content > p:not(.eyebrow) {
+        font-size: 15px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+    }
+
+    .section-heading h2 {
+        font-size: 28px;
+    }
+
+    #enquiry-form {
+        padding: 22px;
+    }
+
+}
+/* FORM FEEDBACK MESSAGES */
+
+#form-message {
+    text-align: center;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 10px;
+}
